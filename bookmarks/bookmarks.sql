@@ -205,3 +205,17 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://c
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://vispero.com/lp/color-contrast-checker/','Colour Contrast Analyser (CCA) - Vispero',',acessibilidade-tools,leituras-acessibilidade,online-tools-accessibilidade,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://groups.google.com/my-groups','Meus grupos',',forums,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://paineis.cultura.gov.br/extensions/V6_Mp_Equipamentos_Culturais/index.html','Mapa de Equipamentos Culturais',',profaclaudia,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://tools.pdf24.org/pt/','PDF24 Tools: Soluções gratuitas para todos os problemas com PDFs',',online-tools,online-tools-pdfs,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://tools.pdf24.org/en/all-tools','All Tools - 100% free - PDF24',',online-tools,online-tools-pdfs,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://tosdr.org/en','Home Page - ToS;DR',',online-tools,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://justdeleteme.xyz/pt-BR','Just Delete Me | Um diretório de links diretos para deletar sua conta em serviços da web.',',online-tools,online-tools-legal,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://doaj.org/','Directory of Open Access Journals – DOAJ',',researching-search,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://letsencrypt.org/','Let''s Encrypt',',online-tools-it,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://developer.mozilla.org/pt-BR/','MDN Web Docs',',online-tools-it,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://openstax.org/subjects','Subjects - OpenStax',',online-tools-it,researching-search,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://github.com/wagnermarques/evasaoescolar','wagnermarques/evasaoescolar: evasaoescolar',',fzl-projects-evasaoescolar,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://minhabiblioteca.com.br/login/','Acesse a Minha Biblioteca - Minha Biblioteca (MB)',',researching-search,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://iansommerville.com/engineering-software-products/downloads/','Supplements - Engineering Software Products',',leituras-bibliotecas,leituras-ti-engsoft,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://openstax.org/subjects/math','Browse free math textbooks | OpenStax',',leituras-bibliotecas,leituras-math,leituras-sites,math-leituras,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://openstax.org/blog/explore/subject/Math','Math blog posts - OpenStax',',math-blogs,social-blogs-math,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://gemini.google.com/app?hl=pt-BR','Google Gemini',',edu-sites,educator-sites,online-tools-educators,','',0);
