@@ -242,3 +242,8 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://w
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www-periodicos-capes-gov-br.ez87.periodicos.capes.gov.br/index.php?option=com_ptreinaments&Itemid=306','Portal .periodicos. CAPES',',cursos-sites,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www.podbean.com/site/user/initPodcast','Init Podcast | Podbean',',online-tools,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://cta.ifrs.edu.br/tecnologia-assistiva/ferramentas-gratuitas-de-ta/','Ferramentas gratuitas de Tecnologia Assistiva - Centro Tecnológico de Acessibilidade do IFRS',',pos-profei-leitura,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www-periodicos-capes-gov-br.ez87.periodicos.capes.gov.br/index.php/treinamentos/calendario.html','Calendário',',cursos-sites,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://solvefortomorrowbrasil.com.br/','Solve for tomorrow',',educator-parts,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://portaldoparticipante.cps.sp.gov.br/Pages/Operacao/Inscrito','Minhas Inscrições - Portal do Participante',',cursos-sites,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://editoraunesp.com.br/blog','Blog - Fundação Editora Unesp',',com&tasks,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://editoraunesp.com.br/catalogo/ebooks','Catálogo - Fundação Editora Unesp',',ebooks,leituras-bibliotecas,leituras-sites,','',0);
