@@ -247,3 +247,5 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://s
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://portaldoparticipante.cps.sp.gov.br/Pages/Operacao/Inscrito','Minhas Inscrições - Portal do Participante',',cursos-sites,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://editoraunesp.com.br/blog','Blog - Fundação Editora Unesp',',com&tasks,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://editoraunesp.com.br/catalogo/ebooks','Catálogo - Fundação Editora Unesp',',ebooks,leituras-bibliotecas,leituras-sites,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon','Google AI Studio',',ias-basicas,online-tools-ias-basicas,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://aistudio.google.com/api-keys','API keys | Google AI Studio',',cockpits-,cockpits-ias,','',0);
