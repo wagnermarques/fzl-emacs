@@ -553,7 +553,7 @@ Pede a senha do `sudo` no minibuffer caso necessário."
           (local-set-key (kbd "s") #'fzl-vpn-status)
           (setq-local buffer-read-only t))
         (let ((proc (start-process "fzl-openvpn" buf
-                                   "sudo" "openvpn" (file-name-nondirectory ovpn-file))))
+                                   "sudo" "openvpn" ovpn-file)))
           (set-process-filter proc #'fzl-vpn--process-filter)
           (set-process-sentinel proc #'fzl-vpn--process-sentinel)
           (pop-to-buffer buf)

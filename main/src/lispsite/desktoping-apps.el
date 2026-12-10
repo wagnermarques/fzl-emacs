@@ -12,6 +12,7 @@
 (require 'subr-x)
 (require 'fzl-util-browser nil t)
 (require 'fzl-remote-unesp nil t)
+(require 'fzl-remote-servers nil t)
 (require 'fzl-dashboard nil t)
 
 ;;; ============================================================================
@@ -1860,6 +1861,20 @@ With prefix argument `C-u', prompt for directory."
 (define-key desktoping-apps-map (kbd "s t") #'fzl/remote-unesp-terminal)
 (define-key desktoping-apps-map (kbd "s c") #'fzl/remote-unesp-check-connection)
 
+;; Servidores Remotos (registro fzl/remote-servers) keybindings (Prefix: C-c d h)
+;; Each command asks for the server (default: last used).
+(define-key desktoping-apps-map (kbd "h d") #'fzl/remote-dired)
+(define-key desktoping-apps-map (kbd "h D") #'fzl/remote-dired-root)
+(define-key desktoping-apps-map (kbd "h f") #'fzl/remote-find-file)
+(define-key desktoping-apps-map (kbd "h m") #'fzl/remote-magit)
+(define-key desktoping-apps-map (kbd "h t") #'fzl/remote-terminal)
+(define-key desktoping-apps-map (kbd "h s") #'fzl/remote-shell)
+(define-key desktoping-apps-map (kbd "h a") #'fzl/remote-treemacs-add-project)
+(define-key desktoping-apps-map (kbd "h R") #'fzl/remote-treemacs-remove-projects)
+(define-key desktoping-apps-map (kbd "h c") #'fzl/remote-check)
+(define-key desktoping-apps-map (kbd "h k") #'fzl/remote-copy-ssh-id)
+(define-key desktoping-apps-map (kbd "h x") #'fzl/remote-cleanup-connections)
+
 ;; Dashboard / Status das Features (Prefix: C-c d F)
 (define-key desktoping-apps-map (kbd "F") #'fzl/dashboard-show)
 
@@ -1892,6 +1907,7 @@ With prefix argument `C-u', prompt for directory."
      ["Terminal SSH Remoto" fzl/remote-unesp-terminal :keys "C-c d s t" :help "Abre terminal interativo SSH no servidor UNESP"]
      "---"
      ["Verificar Status da VPN / Servidor" fzl/remote-unesp-check-connection :keys "C-c d s c" :help "Testa se a VPN tun0 está ativa e o servidor acessível"])
+    ("Servidores Remotos (TRAMP)" :filter fzl/remote--menu-filter)
     ("Databases (.env)"
      ("Conectar SQLi (REPL)" :filter fzl-sql--menu-connect-filter)
      ("Perfil Ativo no Org-Babel" :filter fzl-sql--menu-org-babel-filter)

@@ -165,6 +165,7 @@
 (require 'fzl-ide-feat-menus)
 (require 'desktoping-apps)
 (require 'fzl-remote-unesp)
+(require 'fzl-remote-servers)
 (require 'fzl-dashboard)
 ;(require 'fzl-ide-feat-warp)
 

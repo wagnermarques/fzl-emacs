@@ -131,6 +131,26 @@ Acesso rápido pelo menu: =Desktoping -> Config files=
 | =C-c d c d= | ~desktoping-config-docker-service~   | Abre =docker.service= com sudo via TRAMP                              |
 | =C-c d c b= | ~desktoping-config-mariadb-service~  | Abre =mariadb.service= com sudo via TRAMP                             |
 
+** 6.1 Servidores Remotos via TRAMP (Prefixo =C-c d h=)
+
+Servidores configurados em ~fzl/remote-servers~ (UNESP =200.145.9.174= e LAN =192.168.3.79=).
+Cada comando pergunta o servidor (padrão: o último usado). Também no menu
+/Desktoping → Servidores Remotos (TRAMP)/, com um submenu por servidor.
+
+| Atalho      | Comando Lisp                           | O que faz                                                        |
+|-------------+----------------------------------------+------------------------------------------------------------------|
+| =C-c d h d= | ~fzl/remote-dired~                     | Dired na home remota (=C-u= pergunta o diretório)                |
+| =C-c d h D= | ~fzl/remote-dired-root~                | Dired em =/= remoto como root (ssh + sudo multi-hop)             |
+| =C-c d h f= | ~fzl/remote-find-file~                 | =find-file= começando no servidor                                |
+| =C-c d h m= | ~fzl/remote-magit~                     | Magit em um repositório remoto                                   |
+| =C-c d h t= | ~fzl/remote-terminal~                  | Terminal SSH (term)                                              |
+| =C-c d h s= | ~fzl/remote-shell~                     | =M-x shell= rodando no servidor                                  |
+| =C-c d h a= | ~fzl/remote-treemacs-add-project~      | Adiciona diretório remoto como projeto no Treemacs               |
+| =C-c d h R= | ~fzl/remote-treemacs-remove-projects~  | Remove todos os projetos remotos do Treemacs                     |
+| =C-c d h c= | ~fzl/remote-check~                     | Testa se o servidor responde na porta SSH                        |
+| =C-c d h k= | ~fzl/remote-copy-ssh-id~               | =ssh-copy-id= (acaba com pedidos de senha)                       |
+| =C-c d h x= | ~fzl/remote-cleanup-connections~       | Encerra todas as conexões TRAMP                                  |
+
 ** 7. Introspecção e Descoberta de Teclas no Emacs
 
 | Atalho              | Comando Lisp        | O que faz                                                               |
