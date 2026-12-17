@@ -269,3 +269,5 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://a
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://owasp.org/projects/top-ten','OWASP Top 10 | OWASP Foundation',',seguranca-sites,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://core.telegram.org/','Telegram APIs',',fzl-projects-integrations,integrations,ler,telegr-g-ler,toimplement-integrations,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://ocw.mit.edu/search/?q=math','Search | MIT OpenCourseWare | Free Online Course Materials',',cursos-sites,telegr-g-aulas,telegr-g-ler,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://camel.apache.org/blog/','Blog - Apache Camel',',leituras-ti,telegr-g-ler,telgr-g-ler,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www.youtube.com/shorts/Knvewcroch8','(3231) Decore +20 fórmulas de TRIGONOMETRIA com UM desenho - YouTube',',telegr-g-aulas,telegr-g-ler,','',0);
