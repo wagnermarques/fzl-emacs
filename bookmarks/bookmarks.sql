@@ -273,3 +273,5 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://c
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www.youtube.com/shorts/Knvewcroch8','(3231) Decore +20 fórmulas de TRIGONOMETRIA com UM desenho - YouTube',',telegr-g-aulas,telegr-g-ler,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital','Acessibilidade Digital — Governo Digital',',pos-profei-leitura,telegr-g-ler,telgr-g-ler,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://x.com/Math_files/status/2134850084848513300','Math Files no X: "Can you HEAR math? 🎧 Every sound comes straight from the equation. Headphones on." / X',',aulas-math,telegr-g-aulas,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://github.com/wagnermarques','wagnermarques (Wagner Marques) · GitHub',',repos,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://learn.github.com/credentials','GitHub Learn - Credentials',',certificações,','',0);
