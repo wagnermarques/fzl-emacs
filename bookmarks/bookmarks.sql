@@ -275,3 +275,5 @@ INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://w
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://x.com/Math_files/status/2134850084848513300','Math Files no X: "Can you HEAR math? 🎧 Every sound comes straight from the equation. Headphones on." / X',',aulas-math,telegr-g-aulas,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://github.com/wagnermarques','wagnermarques (Wagner Marques) · GitHub',',repos,','',0);
 INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://learn.github.com/credentials','GitHub Learn - Credentials',',certificações,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://gitlab.com/dashboard/projects','Projects · GitLab',',repos,','',0);
+INSERT OR REPLACE INTO bookmarks(URL,metadata,tags,desc,flags) VALUES('https://id.atlassian.com/login?continue=https%3A%2F%2Fwww.atlassian.com%2Fgateway%2Fapi%2Fstart%2Fauthredirect%3Fcontinue%3Dhttps%253A%252F%252Fbitbucket.org%252F&application=wac--ic&email=wagnerdocri%40gmail.com','Entre para continuar',',repos,','',0);
